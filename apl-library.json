@@ -1,20 +1,20 @@
 {
-  "name": "mistral_common",
-  "package": "mistral_common",
-  "version": "1.0.0",
-  "title": "مكتبة mistral_common — مكتبة mistral_common للغة APL للغة APL",
-  "description": "مكتبة mistral_common للغة APL. كلمات عربية للغة APL تلف حزمة mistral_common.",
-  "entry": "mistral_common_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mistral_common"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mistral_common"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mistral_common"
+ "name": "mistral_common",
+ "package": "mistral_common",
+ "version": "1.0.0",
+ "title": "مكتبة mistral_common للغة APL",
+ "description": "مكتبة mistral_common للغة APL. كلمات عربية للغة APL تلف حزمة mistral_common.",
+ "entry": "mistral_common_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mistral_common"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mistral_common"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mistral_common"
 }
