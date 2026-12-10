@@ -3,7 +3,7 @@
  "package": "mistral_common",
  "version": "1.0.0",
  "title": "مكتبة mistral_common للغة APL",
- "description": "مكتبة mistral_common للغة APL. كلمات عربية للغة APL تلف حزمة mistral_common.",
+ "description": "أدوات مشتركة لنماذج Mistral بأسماء عربية: الأساسيات وتحويلات الصوت.",
  "entry": "mistral_common_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
